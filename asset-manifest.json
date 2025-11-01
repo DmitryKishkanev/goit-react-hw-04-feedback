@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/goit-react-hw-04-feedback/static/css/main.351af07c.css",
+    "main.js": "/goit-react-hw-04-feedback/static/js/main.e810c76b.js",
+    "static/media/background-image.jpg": "/goit-react-hw-04-feedback/static/media/background-image.eefa42dbfddba2be9b7b.jpg",
+    "index.html": "/goit-react-hw-04-feedback/index.html",
+    "main.351af07c.css.map": "/goit-react-hw-04-feedback/static/css/main.351af07c.css.map",
+    "main.e810c76b.js.map": "/goit-react-hw-04-feedback/static/js/main.e810c76b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.351af07c.css",
+    "static/js/main.e810c76b.js"
+  ]
+}
